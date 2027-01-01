@@ -22,7 +22,7 @@ import { describe, it, before, after } from 'node:test';
 import AsteriskManagerInterface from '../src';
 import { config } from 'dotenv';
 
-config();
+config({ quiet: true });
 
 describe('Unit Tests', async () => {
     const ami = new AsteriskManagerInterface({
